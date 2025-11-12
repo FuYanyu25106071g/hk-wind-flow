@@ -25,3 +25,11 @@ Install dependencies via pip:
 
 ```bash
 pip install -r requirements.txt
+```
+
+## Contributors
+
+We thank all contributors to this project! See [CONTRIBUTORS.md](CONTRIBUTORS.md) for the full list.
+
+Special thanks to:
+- [@Zhuyufeng-02](https://github.com/Zhuyufeng-02)
